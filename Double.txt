@@ -1,0 +1,12 @@
+Double
+
+public class DoubleRoom extends Room {
+    public DoubleRoom(int roomNumber) {
+        super(roomNumber);
+    }
+
+    @Override
+    public double getPrice() {
+        return 80.0;
+    }
+}

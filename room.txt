@@ -1,0 +1,27 @@
+room
+
+import java.io.Serializable;
+
+public abstract class Room implements Serializable {
+    private int roomNumber;
+    private boolean reserved;
+
+    public Room(int roomNumber) {
+        this.roomNumber = roomNumber;
+        this.reserved = false;
+    }
+
+    public int getRoomNumber() {
+        return roomNumber;
+    }
+
+    public boolean isReserved() {
+        return reserved;
+    }
+
+    public void setReserved(boolean reserved) {
+        this.reserved = reserved;
+    }
+
+    public abstract double getPrice();
+}

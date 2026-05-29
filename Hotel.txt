@@ -1,0 +1,34 @@
+Hotel
+
+import java.io.Serializable;
+
+public class Hotel implements Serializable {
+    private String name;
+    private Room[] rooms;
+
+    public Hotel(String name, Room[] rooms) {
+        this.name = name;
+        this.rooms = rooms;
+    }
+
+    public Room[] getRooms() {
+        return rooms;
+    }
+
+    public boolean isFull() {
+        for (Room room : rooms) {
+            if (!room.isReserved()) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    public boolean reserveRoom(Room room) {
+        if (!room.isReserved()) {
+            room.setReserved(true);
+            return true;
+        }
+        return false;
+    }
+}

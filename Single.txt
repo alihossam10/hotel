@@ -1,0 +1,13 @@
+Single
+
+public class SingleRoom extends Room {
+    public SingleRoom(int roomNumber) {
+        super(roomNumber);
+    }
+
+    @Override
+    public double getPrice() {
+        return 50.0;
+    }
+}
+
